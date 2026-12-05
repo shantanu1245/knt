@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KNT Creations — Website (Stage 1: frontend)
 
-## Getting Started
+Premium storefront and brand site for **KNT Creations India Pvt. Ltd.** — planters, garden décor, rock work, theming and climbing walls, crafted in Pune since 1998.
 
-First, run the development server:
+> **Stage 1 is a frontend demonstration.** Cart, checkout, accounts, enquiries and the admin dashboard run entirely in the browser. No payment is taken, no account is created on a server and no form is sent to KNT Creations. Prices, SKUs, dimensions, weights and stock are **sample values** and are labelled as such in the UI.
+
+## Quick start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local   # optional — defaults work for local dev
+npm run dev                  # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Script | Purpose |
+| --- | --- |
+| `npm run dev` | Development server (Turbopack) |
+| `npm run build` / `npm start` | Production build / serve |
+| `npm run typecheck` | `tsc --noEmit` (strict) |
+| `npm run lint` | ESLint (Next + React Compiler rules) |
+| `npm test` | Vitest unit + component tests |
+| `npm run check` | typecheck + lint + test |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## What's inside
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Storefront** — home, shop (search, filters, sort, load more), 17 collection pages, 390 product pages, quick view, wishlist, cart drawer & page, 3-step demo checkout with confirmation.
+- **Brand** — About (timeline, craft), Projects gallery (masonry, filters, lightbox) + project pages, Custom Projects brief, Contact (business & product enquiry forms, click-to-load map, WhatsApp), FAQ (genuine Q&A, FAQPage schema).
+- **Customer account (demo)** — sign in / register / forgot / reset, dashboard, profile, address book, orders with tracking, cancellations & return requests.
+- **Admin preview** — `/admin`: dashboard, reports, orders, products (add/edit with validation), categories, inventory, customers, enquiries, quotations, projects, banners, homepage content, settings. Sample data; nothing is saved.
 
-## Learn More
+## Documentation
 
-To learn more about Next.js, take a look at the following resources:
+- [ARCHITECTURE.md](ARCHITECTURE.md) — structure, data flow, Stage 2 seams
+- [AI_RULEBOOK.md](AI_RULEBOOK.md) / [CLAUDE.md](CLAUDE.md) — rules for contributors and AI agents
+- [SECURITY.md](SECURITY.md) — security model and Stage 2 requirements
+- [FIREBASE_SETUP.md](FIREBASE_SETUP.md), [PAYMENT_SETUP.md](PAYMENT_SETUP.md), [DEPLOYMENT.md](DEPLOYMENT.md)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Content provenance
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Company details, timeline, client list, FAQ, commercial terms, category descriptions, product names and photographs come from the existing [kntcreations.com](https://kntcreations.com). Nothing else (statistics, certifications, testimonials) has been invented. See `src/lib/data/` — every sample value is marked `isSampleData` or commented as sample.
