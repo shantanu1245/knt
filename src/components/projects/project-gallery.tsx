@@ -42,7 +42,7 @@ export function ProjectGallery({ projects }: { projects: Project[] }) {
 
   return (
     <div>
-      <div role="toolbar" aria-label="Filter projects" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 pb-2 sm:mx-0 sm:flex-wrap sm:px-0">
+      <div role="toolbar" aria-label="Filter projects" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 pb-2 sm:mx-0 sm:flex-wrap sm:px-0">
         {(["all", ...types] as const).map((type) => (
           <button
             key={type}

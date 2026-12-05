@@ -63,10 +63,10 @@ export function AccountShell({ children }: { children: ReactNode }) {
 
   return (
     <div className="container-page grid gap-8 py-10 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-14 lg:py-14">
-      <aside className="lg:sticky lg:top-28 lg:self-start">
+      <aside className="min-w-0 lg:sticky lg:top-28 lg:self-start">
         <p className="font-serif text-2xl text-forest">{user.name}</p>
         <p className="truncate text-xs text-muted-foreground">{user.email}</p>
-        <nav aria-label="Account" className="no-scrollbar -mx-5 mt-5 flex gap-1 overflow-x-auto px-5 lg:mx-0 lg:flex-col lg:px-0">
+        <nav aria-label="Account" className="no-scrollbar -mx-4 mt-5 flex gap-1 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:flex-col lg:px-0">
           {nav.map((item) => (
             <Link
               key={item.href}
